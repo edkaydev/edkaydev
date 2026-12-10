@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="Kayiira Edward — Software and Data Engineer">
+  <rect width="1000" height="280" rx="24" fill="#f3eee1"/>
+  <rect x="1" y="1" width="998" height="278" rx="23" fill="none" stroke="#e1d7c0" stroke-width="2"/>
+
+  <!-- accent blobs -->
+  <circle cx="70" cy="55" r="120" fill="#ff5fa8" opacity="0.16"/>
+  <circle cx="945" cy="35" r="95" fill="#c7df3a" opacity="0.22"/>
+  <circle cx="900" cy="255" r="130" fill="#b48cf0" opacity="0.18"/>
+  <circle cx="500" cy="300" r="140" fill="#ff5fa8" opacity="0.06"/>
+
+  <text x="60" y="150" font-family="Inter, Manrope, system-ui, -apple-system, Segoe UI, sans-serif" font-size="58" font-weight="800" fill="#0a0a0a" letter-spacing="-1">Kayiira Edward</text>
+  <text x="62" y="196" font-family="Inter, Manrope, system-ui, -apple-system, Segoe UI, sans-serif" font-size="24" font-weight="600" fill="#6b6355">Software &amp; Data Engineer  ·  Builder  ·  Community Nerd</text>
+
+  <g font-family="Inter, Manrope, system-ui, sans-serif" font-size="15" font-weight="700">
+    <rect x="62" y="222" width="150" height="34" rx="17" fill="#ff5fa8"/>
+    <text x="137" y="244" text-anchor="middle" fill="#f3eee1">SOFTWARE</text>
+    <rect x="224" y="222" width="120" height="34" rx="17" fill="#c7df3a"/>
+    <text x="284" y="244" text-anchor="middle" fill="#0a0a0a">DATA</text>
+    <rect x="356" y="222" width="128" height="34" rx="17" fill="#b48cf0"/>
+    <text x="420" y="244" text-anchor="middle" fill="#0a0a0a">AI / ML</text>
+  </g>
+
+  <text x="940" y="150" text-anchor="end" font-family="Inter, Manrope, system-ui, sans-serif" font-size="74" font-weight="800" fill="#0a0a0a" opacity="0.08">UG</text>
+</svg>
