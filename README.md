@@ -132,9 +132,6 @@ const edkaydev = {
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" alt="Fire" width="34" /> `04` / GitHub Activity
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats-delta-one-66.vercel.app/api?username=edkaydev&show_icons=true&hide_border=true&bg_color=F3EEE1&title_color=FF5FA8&icon_color=C7DF3A&text_color=0A0A0A&ring_color=B48CF0&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats-delta-one-66.vercel.app/api/top-langs/?username=edkaydev&layout=compact&hide_border=true&bg_color=F3EEE1&title_color=FF5FA8&text_color=0A0A0A" alt="Top languages" />
-  <br/><br/>
   <img width="90%" src="https://streak-stats.demolab.com?user=edkaydev&hide_border=true&background=F3EEE1&ring=FF5FA8&fire=C7DF3A&currStreakLabel=B48CF0&sideLabels=0A0A0A&currStreakNum=0A0A0A&sideNums=0A0A0A&dates=6B6355" alt="GitHub streak" />
 </div>
 
