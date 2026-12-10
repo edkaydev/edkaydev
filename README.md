@@ -21,9 +21,15 @@
     <img src="https://img.shields.io/badge/EMAIL-F3EEE1?style=for-the-badge&logo=gmail&logoColor=0A0A0A&labelColor=0A0A0A" alt="Email" />
   </a>
 
+  <br/><br/>
+
+  <img src="https://komarev.com/ghpvc/?username=edkaydev&style=flat-square&color=0A0A0A&label=PROFILE+VIEWS" alt="Profile views" />
+
 </div>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Smiling%20Face%20with%20Sunglasses.png" alt="Cool face" width="34" /> `01` / About Me
+
+Software & data engineer out of Uganda. I turn messy real-world problems — flooded drains, noisy customer feedback, manual course evaluations — into tools people actually use, end to end: data, backend, frontend, and the AI layer in between.
 
 ```ts
 const edkaydev = {
@@ -133,6 +139,8 @@ const edkaydev = {
 </div>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="34" /> `05` / Let's Build Something Useful
+
+Got an idea, a bug, or just want to talk tech? My inbox and DMs are always open.
 
 <div align="center">
 
